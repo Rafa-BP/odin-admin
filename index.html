@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body id="grid-main">
+    <aside id="dashboard">
+      <header id="dash-logo">
+        <img
+          src="./static/svgs/view-dashboard.svg"
+          alt="Dashboard Logo"
+          id="img-medium"
+        />
+        <h2>Dashboard</h2>
+      </header>
+      <br />
+      <nav>
+        <img src="static/svgs/home.svg" alt="Home Logo" id="img-small" />
+        <h2>Home</h2>
+      </nav>
+      <nav>
+        <img
+          src="static/svgs/card-account-details-outline.svg"
+          alt="Home Logo"
+          id="img-small"
+        />
+        <h2>Profile</h2>
+      </nav>
+      <nav>
+        <img
+          src="static/svgs/message-reply.svg"
+          alt="Home Logo"
+          id="img-small"
+        />
+        <h2>Messages</h2>
+      </nav>
+      <nav>
+        <img
+          src="static/svgs/clock-time-three.svg"
+          alt="Home Logo"
+          id="img-small"
+        />
+        <h2>History</h2>
+      </nav>
+      <nav>
+        <img
+          src="static/svgs/file-multiple.svg"
+          alt="Home Logo"
+          id="img-small"
+        />
+        <h2>Tasks</h2>
+      </nav>
+      <nav>
+        <img
+          src="static/svgs/account-group.svg"
+          alt="Home Logo"
+          id="img-small"
+        />
+        <h2>Communities</h2>
+      </nav>
+      <br />
+      <nav>
+        <img src="static/svgs/cog.svg" alt="Home Logo" id="img-small" />
+        <h2>Settings</h2>
+      </nav>
+      <nav>
+        <img src="static/svgs/help-box.svg" alt="Home Logo" id="img-small" />
+        <h2>Support</h2>
+      </nav>
+      <nav>
+        <img
+          src="static/svgs/shield-check.svg"
+          alt="Home Logo"
+          id="img-small"
+        />
+        <h2>Privacy</h2>
+      </nav>
+    </aside>
+    <header id="header">
+      <div class="header-row">
+        <img src="./static/svgs/magnify.svg" alt="" id="magnify" />
+        <input type="text" id="input" />
+      </div>
+      <div class="header-row" style="justify-content: start">
+        <img src="static/svgs/bell-ring-outline.svg" alt="" id="magnify" />
+        <img src="./static/svgs/account-star.svg" alt="" id="user" />
+        <h3>Account Username</h3>
+      </div>
+      <div class="header-row">
+        <img src="./static/svgs/account-star.svg" alt="" id="user" />
+        <h3>Account (@username)</h3>
+      </div>
+      <div class="header-row">
+        <button id="btn"><strong>New</strong></button>
+        <button id="btn"><strong>Upload</strong></button>
+        <button id="btn"><strong>Share</strong></button>
+      </div>
+    </header>
+    <main id="main">
+      <h2 id="main-title">Your Projects</h2>
+      <h2 id="main-title-secound">Announcements</h2>
+      <div class="announcement" id="announcement-first">
+        <h4>Site Maintenance</h4>
+        <p>Content...</p>
+        <hr />
+        <h4>Community Share Day</h4>
+        <p>Content...</p>
+        <hr />
+        <h4>Updated Privacy Policy</h4>
+        <p>Content...</p>
+      </div>
+      <div class="project" style="grid-row: 2/4">
+        <h4>Super Cool Project</h4>
+        <p>Text...</p>
+        <div style="display: flex; justify-content: end" id="padChild">
+          <img
+            src="./static/svgs/star-plus-outline.svg"
+            alt=""
+            id="img-small"
+            style="filter: none"
+          />
+          <img
+            src="./static/svgs/eye-plus-outline.svg"
+            alt=""
+            id="img-small"
+            style="filter: none"
+          />
+          <img
+            src="./static/svgs/source-fork.svg"
+            alt=""
+            id="img-small"
+            style="filter: none"
+          />
+        </div>
+      </div>
+      <div class="project" style="grid-row: 2/4">
+        <h4>Less Cool Project</h4>
+        <p>Text...</p>
+        <div style="display: flex; justify-content: end" id="padChild">
+          <img
+            src="./static/svgs/star-plus-outline.svg"
+            alt=""
+            id="img-small"
+            style="filter: none"
+          />
+          <img
+            src="./static/svgs/eye-plus-outline.svg"
+            alt=""
+            id="img-small"
+            style="filter: none"
+          />
+          <img
+            src="./static/svgs/source-fork.svg"
+            alt=""
+            id="img-small"
+            style="filter: none"
+          />
+        </div>
+      </div>
+      <div class="project" style="grid-row: 4/6">
+        <h4>Impossible App</h4>
+        <p>Text...</p>
+        <div style="display: flex; justify-content: end" id="padChild">
+          <img
+            src="./static/svgs/star-plus-outline.svg"
+            alt=""
+            id="img-small"
+            style="filter: none"
+          />
+          <img
+            src="./static/svgs/eye-plus-outline.svg"
+            alt=""
+            id="img-small"
+            style="filter: none"
+          />
+          <img
+            src="./static/svgs/source-fork.svg"
+            alt=""
+            id="img-small"
+            style="filter: none"
+          />
+        </div>
+      </div>
+      <div class="project" style="grid-row: 4/6">
+        <h4>Easy Peasy App</h4>
+        <p>Text...</p>
+        <div style="display: flex; justify-content: end" id="padChild">
+          <img
+            src="./static/svgs/star-plus-outline.svg"
+            alt=""
+            id="img-small"
+            style="filter: none"
+          />
+          <img
+            src="./static/svgs/eye-plus-outline.svg"
+            alt=""
+            id="img-small"
+            style="filter: none"
+          />
+          <img
+            src="./static/svgs/source-fork.svg"
+            alt=""
+            id="img-small"
+            style="filter: none"
+          />
+        </div>
+      </div>
+      <div class="project" style="grid-row: 6/8">
+        <h4>Ad Blocker</h4>
+        <p>Text...</p>
+        <div style="display: flex; justify-content: end" id="padChild">
+          <img
+            src="./static/svgs/star-plus-outline.svg"
+            alt=""
+            id="img-small"
+            style="filter: none"
+          />
+          <img
+            src="./static/svgs/eye-plus-outline.svg"
+            alt=""
+            id="img-small"
+            style="filter: none"
+          />
+          <img
+            src="./static/svgs/source-fork.svg"
+            alt=""
+            id="img-small"
+            style="filter: none"
+          />
+        </div>
+      </div>
+      <div class="project" style="grid-row: 6/8">
+        <h4>Money Maker</h4>
+        <p>Text...</p>
+        <div style="display: flex; justify-content: end" id="padChild">
+          <img
+            src="./static/svgs/star-plus-outline.svg"
+            alt=""
+            id="img-small"
+            style="filter: none"
+          />
+          <img
+            src="./static/svgs/eye-plus-outline.svg"
+            alt=""
+            id="img-small"
+            style="filter: none"
+          />
+          <img
+            src="./static/svgs/source-fork.svg"
+            alt=""
+            id="img-small"
+            style="filter: none"
+          />
+        </div>
+      </div>
+    </main>
+  </body>
+</html>
